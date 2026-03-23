@@ -1,11 +1,5 @@
 let subtotal = 0;
 
-const printBtn = document.getElementById("printBtn");
-
-printBtn.addEventListener("click", () => {
-    window.print();
-})
-
 // Add Item Function
 function addItem() {
     const name = document.getElementById("name").value.trim();
